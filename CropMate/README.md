@@ -197,22 +197,6 @@ CropMate can be valuable for:
 4. **Home Gardeners**: Managing plant health in home gardens and small plots
 5. **Agricultural Researchers**: Collecting data on disease prevalence and patterns
 
-## 🔮 Future Improvements
 
-- Offline functionality for areas with limited connectivity
-- Multi-language support for global accessibility
-- Integration with weather data for contextual recommendations
-- Community features to connect farmers facing similar challenges
-- Mobile application with native camera integration
-
-## 👨‍💻 Contributors
-
-- Tanmaya Panigrahi - Developer
-
-## 📜 License
-
-MIT License
-
----
 
 *CropMate: Empowering farmers with AI-driven insights for healthier crops and sustainable yields.*
